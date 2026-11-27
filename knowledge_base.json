@@ -1,0 +1,338 @@
+[
+  {
+    "title": "Breast Cancer Screening: General Principles",
+    "publisher": "Synthetic educational dataset; not an official WHO publication",
+    "doc_type": "educational overview",
+    "year": 2026,
+    "section": "Screening principles",
+    "text": "Breast cancer screening refers to testing people who do not have breast symptoms in order to identify possible disease earlier. Screening is different from diagnostic assessment: a person with a new lump, nipple discharge, skin change or other concerning symptom needs clinical assessment rather than simply waiting for a routine screening appointment. Mammography is an imaging test used in some screening programmes. The balance of benefits and harms depends on age, personal risk, local disease patterns, available diagnostic services and the applicable national guideline. Possible benefits include finding some cancers before they cause symptoms. Possible harms include false-positive results, additional imaging or biopsy, anxiety, overdiagnosis and false-negative results. Screening intervals and starting ages differ among professional organisations and countries. A decision-support system should therefore identify the guideline and jurisdiction being applied, show the date of that guidance, and avoid presenting one country's schedule as universal. The software should not diagnose cancer or replace a clinician's assessment.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Global Breast Cancer Initiative: Implementation Concepts",
+    "publisher": "Synthetic educational dataset; based on publicly described global health concepts",
+    "doc_type": "educational overview",
+    "year": 2026,
+    "section": "Health-system implementation",
+    "text": "A breast cancer programme requires more than awareness campaigns or a screening test. An effective pathway connects health promotion, early recognition of possible symptoms, timely clinical diagnosis and access to appropriate treatment. Health systems need trained staff, reliable imaging and pathology services, referral arrangements, treatment capacity, patient navigation and follow-up. Delays can occur when people do not recognise symptoms, face financial or geographic barriers, cannot obtain diagnostic tests, or experience long waits between diagnosis and treatment. Programme monitoring can include time from first presentation to diagnosis, time from diagnosis to treatment, completeness of referrals, stage at diagnosis and access to treatment. These indicators should be interpreted in the context of local resources and data quality. A prototype advisory application can explain the pathway and encourage timely professional assessment, but it cannot determine an individual's diagnosis or guarantee an outcome.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Early Diagnosis of Breast Cancer",
+    "publisher": "Synthetic educational dataset; educational summary",
+    "doc_type": "patient education",
+    "year": 2026,
+    "section": "Early diagnosis",
+    "text": "Early diagnosis means recognising a possible health problem, obtaining a timely clinical assessment, completing appropriate diagnostic tests and starting suitable care when needed. It is not the same as screening, which is offered to people without symptoms. Changes that deserve medical assessment include a new breast or underarm lump, a change in breast size or shape, skin dimpling or persistent redness, a newly inverted nipple, or unusual nipple discharge. Many breast changes have causes other than cancer, so a symptom does not establish a diagnosis. A clinician may take a history, examine the breast and arrange imaging or a biopsy depending on the findings. People should not delay seeking care because a lump is painless or because they have no family history. Health services can support early diagnosis through awareness, accessible first-contact care, clear referral pathways and timely communication of test results.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Breast Healthcare in Low- and Middle-Income Settings",
+    "publisher": "Synthetic educational dataset; context summary",
+    "doc_type": "health-system overview",
+    "year": 2026,
+    "section": "Resource-sensitive care",
+    "text": "Breast healthcare in settings with constrained resources should be organised around a feasible, connected pathway. Public education, clinical breast assessment, diagnostic imaging, pathology, referral and treatment need to work together. Introducing a screening technology without the capacity to investigate abnormal results and provide treatment can create delays and inequity. Local planning should consider workforce availability, equipment maintenance, reliable electricity, pathology turnaround, transport, affordability, referral communication and patient support. A service assessment can record which facilities provide clinical examination, ultrasound, mammography, biopsy, pathology and treatment, as well as the staffing and consumables needed for each service. Data should be disaggregated carefully to identify geographic and access gaps while protecting privacy. A digital advisory tool should present locally approved referral information and should not claim that a facility offers a service unless that information has been verified.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Breast Cancer Risk Assessment: General Considerations",
+    "publisher": "Synthetic educational dataset; educational summary",
+    "doc_type": "risk assessment education",
+    "year": 2026,
+    "section": "Risk assessment",
+    "text": "Breast cancer risk is influenced by a combination of factors. Risk factors can include age, family history, inherited genetic variants, personal medical history, previous chest radiation at a young age, breast density and certain reproductive or lifestyle factors. A risk factor changes probability; it does not mean that a person will develop cancer. People without recognised risk factors can still develop breast cancer, and many people with one or more risk factors will not. Risk tools use defined inputs and populations, and their estimates may not be well calibrated for every country or demographic group. A software system should document the model's intended population, input definitions, missing-data handling, validation dataset and limitations. It should not label a person as having or not having cancer. Risk categories are advisory prompts for discussion with a qualified health professional, not diagnoses or guarantees.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Breast Cancer Risk Factors That Cannot Be Changed",
+    "publisher": "Synthetic educational dataset; educational summary",
+    "doc_type": "patient education",
+    "year": 2026,
+    "section": "Non-modifiable risk factors",
+    "text": "Some breast cancer risk factors cannot be changed. These include increasing age, certain inherited genetic variants, a personal history of breast cancer, some previous breast conditions, a strong family history and certain histories of radiation treatment to the chest at a young age. Having a close relative with breast cancer can increase risk, particularly when several relatives are affected or diagnoses occurred at younger ages. However, many people diagnosed with breast cancer have no known family history. Inherited variants such as changes in BRCA1, BRCA2 and PALB2 can substantially increase risk in some families. Genetic counselling may help determine whether genetic testing is appropriate and explain the possible meaning of results for relatives. A family history should be recorded accurately, including which relatives were affected and their approximate ages at diagnosis. Only an appropriately qualified professional can interpret an individual's full risk.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Lifestyle-Related Breast Cancer Risk Factors",
+    "publisher": "Synthetic educational dataset; educational summary",
+    "doc_type": "patient education",
+    "year": 2026,
+    "section": "Lifestyle-related factors",
+    "text": "Research has associated some potentially modifiable factors with breast cancer risk. These may include alcohol consumption, physical inactivity and excess body weight after menopause. The strength and nature of associations can differ by age, menopausal status and other characteristics. Lifestyle information should be discussed respectfully and without blame: breast cancer is not proof that someone made unhealthy choices, and risk cannot be reduced to a single behaviour. A healthy lifestyle can support general wellbeing, but it cannot guarantee prevention. Risk-assessment software should avoid exaggerated claims, moralising language or promises that a particular behaviour will prevent cancer. It should also distinguish established evidence from areas where findings are uncertain. People should consult a health professional for advice appropriate to their circumstances.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Breast Cancer Signs and Symptoms",
+    "publisher": "Synthetic educational dataset; educational summary",
+    "doc_type": "patient education",
+    "year": 2026,
+    "section": "Signs and symptoms",
+    "text": "Possible breast cancer signs include a new lump or thickening in the breast or underarm, a change in breast size or shape, dimpling or other persistent skin changes, a newly changed nipple position, and unusual nipple discharge. Some cancers do not cause a noticeable lump, and symptoms can have non-cancer causes. A symptom checklist cannot confirm or exclude cancer. Anyone noticing a new or persistent breast change should arrange a timely assessment with a qualified healthcare professional, even if the change is painless. A digital system should communicate this clearly, avoid assigning a cancer diagnosis from symptoms alone and provide locally verified routes to clinical care. If symptoms are rapidly worsening or the person feels acutely unwell, they should seek prompt medical help through local health services.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Breast Cancer Risk Factors: Public Health Summary",
+    "publisher": "Synthetic educational dataset; educational summary",
+    "doc_type": "patient education",
+    "year": 2026,
+    "section": "Combined risk factors",
+    "text": "Breast cancer risk reflects multiple influences rather than one isolated cause. Important factors include age and sex-related biology, family and genetic history, personal medical history and some environmental or lifestyle exposures. The presence of a risk factor does not mean cancer is present, while the absence of known risk factors does not eliminate risk. Risk tools should explain which factors they include and which they omit. They should not imply that a short questionnaire captures every relevant clinical detail. In public-health communication, use plain language, explain uncertainty and encourage people with concerns to speak with a clinician. Population-level statistics describe groups and should not be presented as an exact prediction for an individual.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Mammography: What the Test Is",
+    "publisher": "Synthetic educational dataset; educational summary",
+    "doc_type": "patient education",
+    "year": 2026,
+    "section": "Mammography basics",
+    "text": "Mammography is an X-ray examination of the breast. It can be used for screening in people without symptoms or as part of diagnostic assessment when a person has a breast concern. During the examination, the breast is positioned and briefly compressed to obtain images. A screening result is not itself a diagnosis. An abnormal or unclear result may lead to additional mammographic views, ultrasound, clinical review or biopsy. A normal screening result does not rule out every cancer, so new symptoms still require clinical assessment. Whether and when mammography is appropriate depends on age, personal risk, local guidance and discussion of benefits and possible harms. A decision-support application should not invent a universal screening schedule.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Breast Awareness and Screening: Patient Information",
+    "publisher": "Synthetic educational dataset; educational summary",
+    "doc_type": "patient education",
+    "year": 2026,
+    "section": "Breast awareness",
+    "text": "Breast awareness means being familiar with what is usual for one's own body and noticing changes. It is not a substitute for a recommended screening programme or a clinical examination. People should seek medical advice about a new lump, persistent change in breast shape or skin, nipple change or unusual discharge. Routine screening recommendations vary between countries and organisations, and eligibility may depend on age and individual risk. A person with a strong family history or known inherited genetic variant may need a different assessment pathway from someone at average risk. Educational materials should avoid suggesting that self-checking can reliably detect or prevent all breast cancers. The most important message is to report a concerning change and follow professional advice.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Breast Checking: Changes to Notice",
+    "publisher": "Synthetic educational dataset; educational summary",
+    "doc_type": "patient education",
+    "year": 2026,
+    "section": "Noticing changes",
+    "text": "People may notice breast changes while dressing, bathing or during ordinary activities. Changes worth discussing with a healthcare professional include a new lump or thickened area, a persistent change in size or shape, skin dimpling, a new nipple inversion or unusual discharge. These changes do not automatically mean cancer; benign conditions and infections can also cause breast symptoms. Do not rely on a home check or an automated questionnaire to decide that a symptom is harmless. If a change is new, persistent or worrying, arrange a clinical assessment. An application can provide neutral educational information and encourage care-seeking, but it should not ask users to upload intimate images or attempt to diagnose from photographs.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "BRCA1 and BRCA2: Genetic Testing Education",
+    "publisher": "Synthetic educational dataset; educational summary",
+    "doc_type": "patient education",
+    "year": 2026,
+    "section": "Inherited risk and genetic counselling",
+    "text": "BRCA1 and BRCA2 are genes involved in processes that help cells maintain and repair DNA. Certain inherited harmful variants in these genes can increase the likelihood of breast and some other cancers. A genetic test may be considered when personal or family history suggests an inherited cancer risk. Testing decisions are best made with appropriate genetic counselling or a qualified clinician, who can explain possible results, implications for relatives, privacy considerations and available follow-up options. A negative result does not always mean that inherited risk is absent, especially when no known family variant has been identified. A positive result does not mean that cancer is present or inevitable. A software tool should never infer a genetic mutation from family history alone.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Global Breast Cancer Epidemiology: Concepts",
+    "publisher": "Synthetic educational dataset; epidemiology overview",
+    "doc_type": "research background",
+    "year": 2026,
+    "section": "Epidemiological measures",
+    "text": "Breast cancer epidemiology describes how frequently the disease occurs, how outcomes vary across populations and how patterns change over time. Common measures include incidence, mortality, prevalence, survival and age-standardised rates. Counts and crude rates are affected by population size and age structure, so comparisons between countries often require age standardisation. Estimates from international databases may be modelled where registry coverage is incomplete and should be interpreted with their uncertainty and reference year. Researchers should state the data source, case definition, population, period and method used. A prototype knowledge base should not combine figures from different years or methods without explanation. For an MSc project, record the publication year separately from the year of the underlying data.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Breast Cancer in Africa: Research Context",
+    "publisher": "Synthetic educational dataset; regional research overview",
+    "doc_type": "research background",
+    "year": 2026,
+    "section": "African context",
+    "text": "Breast cancer research in Africa must consider differences in population age structures, cancer registration coverage, access to diagnostic services, stage at presentation, treatment availability and health-system resources. Apparent differences in incidence or mortality may reflect both real variation and differences in data collection. Systematic reviews can help summarise evidence, but estimates may vary according to the countries included, study periods and statistical methods. Researchers should avoid treating the continent as a single homogeneous population. Country-specific and subnational evidence is preferable when available. For Nigerian applications, local data quality, referral pathways, affordability and geographic access are important contextual factors. Any risk model developed with data from another population requires careful external validation before local use.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Inherited Breast Cancer: Research Concepts for Nigerian Context",
+    "publisher": "Synthetic educational dataset; research background",
+    "doc_type": "research background",
+    "year": 2026,
+    "section": "Hereditary breast cancer",
+    "text": "Inherited breast cancer research examines how genetic variants and family patterns contribute to risk. The frequency and distribution of variants can differ among populations, which makes locally relevant research important. Family history is useful but is not a genetic test, and a person may carry an inherited variant without a clearly documented family history. Research involving Nigerian populations should report recruitment methods, sample size, ancestry-related limitations, testing methods and ethical safeguards. Findings from a small or selected sample should not be generalised to all Nigerian women. Clinical decisions about genetic testing and risk management require qualified professionals and locally appropriate services. A prototype application should treat inherited-risk indicators as prompts for professional assessment rather than as proof of a mutation.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Factors Associated with Delayed Breast Cancer Presentation",
+    "publisher": "Synthetic educational dataset; research overview",
+    "doc_type": "research background",
+    "year": 2026,
+    "section": "Care-seeking and delays",
+    "text": "Research on delayed presentation explores factors that may affect how quickly a person seeks care after noticing a breast change and how quickly the health system completes diagnosis and treatment. Potential influences include awareness, stigma, fear, cost, transport, distance, trust, family responsibilities, referral processes and availability of diagnostic services. These factors interact and should not be reduced to individual blame. Studies should define delay clearly, specify the time interval measured and distinguish patient-related, provider-related and system-related intervals. In Nigeria and other settings, local qualitative and quantitative evidence can help identify barriers and inform service improvements. A decision-support system can provide clear information and referral prompts, but it cannot solve structural barriers on its own.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Breast Cancer Risk Categories: Safe Communication",
+    "publisher": "Synthetic educational dataset; prototype design guidance",
+    "doc_type": "system guidance",
+    "year": 2026,
+    "section": "Risk category communication",
+    "text": "A prototype risk advisory system may group outputs into categories such as average risk, higher-than-average risk and symptoms reported, but these labels must be defined by the project's validated rules. A category is not a diagnosis and should not be presented as a probability unless the underlying model has been validated and calibrated for the intended population. The system should explain the main factors contributing to the output, identify missing information and state that estimates are uncertain. Symptoms should trigger a separate care-seeking message rather than being treated only as another risk factor. The application should include a clear limitation statement, protect personal information and provide a route to professional assessment. Clinical thresholds and recommendations must be reviewed by qualified healthcare professionals.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Data Quality and Validation for Breast Cancer Risk Tools",
+    "publisher": "Synthetic educational dataset; prototype design guidance",
+    "doc_type": "system guidance",
+    "year": 2026,
+    "section": "Model validation",
+    "text": "A breast cancer risk model should be evaluated using data that are appropriate for its intended population and outcome. Important steps include checking missing values, duplicate records, inconsistent units, implausible values, class imbalance, data leakage and differences between training and test populations. Evaluation may include sensitivity, specificity, precision, recall, F1 score, ROC-AUC and calibration, selected according to the intended use. A model that performs well on one dataset may perform poorly in another population. External validation is important before real-world use. The model should not be described as clinically validated merely because it produces predictions or achieves a high accuracy score. For a student prototype, outputs should be labelled as educational demonstrations and should not guide actual screening or treatment decisions.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Privacy and Ethical Considerations in Breast Health Applications",
+    "publisher": "Synthetic educational dataset; prototype design guidance",
+    "doc_type": "system guidance",
+    "year": 2026,
+    "section": "Privacy and ethics",
+    "text": "Breast health information is sensitive personal information. A digital application should collect only data needed for its stated purpose, explain why each item is requested, restrict access, protect data in transit and at rest, and define retention and deletion procedures. Test datasets should be synthetic or properly de-identified, and should not contain real names, phone numbers, addresses or identifiable medical histories. Users should be told whether information is stored, who can access it and whether it is used for research. Consent and ethics approval requirements depend on the project and jurisdiction. A student prototype should avoid collecting real patient data unless appropriate institutional approval, safeguards and supervision are in place.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Breast Cancer Referral Pathway: General Educational Model",
+    "publisher": "Synthetic educational dataset; prototype design guidance",
+    "doc_type": "health-system overview",
+    "year": 2026,
+    "section": "Referral pathway",
+    "text": "A general breast concern pathway may begin with a person's report of a new or persistent change, followed by assessment at an appropriate health facility. A clinician may perform a history and examination and decide whether imaging, tissue sampling or specialist referral is required. Diagnostic results should be communicated clearly, and people who need further assessment should be supported to complete the referral. The exact pathway depends on local services and national guidance. A digital application should display only verified facility details and should not promise appointment availability. It should distinguish emergency advice from routine referral information and encourage users to seek professional help when symptoms are present.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Interpreting Breast Cancer Statistics Responsibly",
+    "publisher": "Synthetic educational dataset; research methods overview",
+    "doc_type": "research background",
+    "year": 2026,
+    "section": "Statistics and interpretation",
+    "text": "Breast cancer statistics describe populations, not individual certainty. Incidence is the number of new cases in a population over a specified period, while mortality counts deaths attributed to the disease. Prevalence describes people living with a diagnosis at a particular time or over a period. Survival estimates depend on follow-up, stage distribution, treatment access and the statistical method. When citing a statistic, provide the source, publication date, data year, geographic coverage and whether the figure is observed or modelled. Avoid comparing figures that use different definitions or periods. In an application, population statistics can provide context but should not be converted into a personal risk score without a validated method.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Limitations of Automated Breast Cancer Risk Advice",
+    "publisher": "Educational dataset; prototype design guidance",
+    "doc_type": "system guidance",
+    "year": 2026,
+    "section": "Limitations and safety",
+    "text": "An automated breast cancer risk advisory system has important limitations. It may use incomplete information, omit relevant medical factors, rely on datasets that do not represent the user population or apply thresholds that have not been clinically validated. A low-risk output cannot rule out cancer, and a higher-risk output cannot confirm cancer. Symptoms require clinical assessment regardless of a calculated category. The application should show its intended purpose, data sources, model version, validation results and limitations. It should avoid definitive diagnostic language and should not recommend medication, surgery or a screening schedule without an approved clinical basis. Outputs should be reviewed with a qualified healthcare professional.",
+    "provenance": "ducational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  },
+  {
+    "title": "Breast Cancer Education and Health Literacy",
+    "publisher": "Synthetic educational dataset; patient education overview",
+    "doc_type": "patient education",
+    "year": 2026,
+    "section": "Health literacy",
+    "text": "Accessible breast cancer education uses clear language, explains unfamiliar terms and respects cultural and individual differences. Materials should distinguish risk, symptoms, screening, diagnosis and treatment. They should avoid stigma and blame, explain that many breast changes are not cancer, and encourage timely professional assessment for concerning symptoms. Information should be available in formats and languages appropriate to the intended audience. Health literacy testing with representative users can identify confusing wording and improve usability. A chatbot or retrieval system should answer from a reviewed knowledge base, acknowledge when it does not know an answer and avoid inventing clinical recommendations.",
+    "provenance": "Synthetic educational content generated for software prototyping; not an official publication and not a substitute for clinical guidance.",
+    "reference_urls": [
+      "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+      "https://www.cancer.gov/types/breast/causes-risk-factors",
+      "https://www.cdc.gov/breast-cancer/risk-factors/"
+    ]
+  }
+]

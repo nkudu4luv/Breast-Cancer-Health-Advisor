@@ -1,0 +1,211 @@
+[
+  {
+    "id": "breast_cancer_definition",
+    "question": "What is breast cancer?",
+    "aliases": [
+      "Define breast cancer",
+      "Explain breast cancer",
+      "What does breast cancer mean?"
+    ],
+    "answer": "Breast cancer is a disease in which abnormal cells in the breast grow out of control and form a tumour. This definition cannot tell whether a particular person has cancer; that requires assessment by a qualified clinician. [1]",
+    "sources": [
+      {
+        "title": "Breast cancer",
+        "publisher": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer"
+      }
+    ]
+  },
+  {
+    "id": "early_signs",
+    "question": "What are the early signs of breast cancer?",
+    "aliases": [
+      "What are the first signs of breast cancer?",
+      "What are the warning signs of breast cancer?",
+      "What breast changes should I look out for?"
+    ],
+    "answer": "Possible signs include a new breast or underarm lump or thickening, a change in breast size or shape, skin dimpling or persistent changes, a newly changed nipple position, or unusual nipple discharge. A symptom does not establish a diagnosis. Arrange timely clinical assessment for a new or persistent change, even if it is painless. [1]",
+    "sources": [
+      {
+        "title": "Breast cancer",
+        "publisher": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer"
+      }
+    ]
+  },
+  {
+    "id": "painless_breast_cancer",
+    "question": "Can breast cancer occur without pain?",
+    "aliases": [
+      "Can breast cancer be painless?",
+      "Does breast cancer always hurt?",
+      "Can a breast lump be painless?"
+    ],
+    "answer": "Yes. A breast cancer-related change or lump can be painless. Lack of pain cannot rule cancer out. Arrange timely clinical assessment for any new or persistent breast change. [1]",
+    "sources": [
+      {
+        "title": "Breast cancer",
+        "publisher": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer"
+      }
+    ]
+  },
+  {
+    "id": "family_history",
+    "question": "Does family history increase breast cancer risk?",
+    "aliases": [
+      "Can breast cancer run in families?",
+      "Does having a relative with breast cancer raise my risk?",
+      "Is breast cancer hereditary?"
+    ],
+    "answer": "A family history can increase breast cancer risk, especially when close relatives are affected. Many people diagnosed with breast cancer have no known family history, so its absence does not rule cancer out. A qualified clinician can help interpret your family's history. [1]",
+    "sources": [
+      {
+        "title": "Breast cancer risk factors",
+        "publisher": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/breast-cancer/risk-factors/index.html"
+      }
+    ]
+  },
+  {
+    "id": "mammography_vs_ultrasound",
+    "question": "What is the difference between mammography and ultrasound?",
+    "aliases": [
+      "How is a mammogram different from a breast ultrasound?",
+      "Mammogram versus ultrasound",
+      "Does breast ultrasound use X-rays?"
+    ],
+    "answer": "Mammography uses low-dose X-rays to create breast images. Breast ultrasound uses sound waves. They are different tests; a clinician may recommend one or both depending on the reason for assessment. Neither test is automatically a substitute for the other. [1][2]",
+    "sources": [
+      {
+        "title": "Mammograms",
+        "publisher": "National Cancer Institute",
+        "url": "https://www.cancer.gov/types/breast/screening/mammograms"
+      },
+      {
+        "title": "Breast Ultrasound",
+        "publisher": "RadiologyInfo.org (ACR/RSNA)",
+        "url": "https://www.radiologyinfo.org/en/info/breastus"
+      }
+    ]
+  },
+  {
+    "id": "brca1",
+    "question": "What is BRCA1?",
+    "aliases": [
+      "What does BRCA1 do?",
+      "What is the BRCA1 gene?",
+      "Tell me about BRCA1"
+    ],
+    "answer": "BRCA1 is a gene that helps cells repair damaged DNA. Certain harmful inherited changes in BRCA1 can increase the risk of breast and some other cancers. A variant does not mean cancer is present or inevitable; a qualified clinician or genetic counsellor can explain testing and results. [1]",
+    "sources": [
+      {
+        "title": "BRCA Gene Changes: Cancer Risk and Genetic Testing",
+        "publisher": "National Cancer Institute",
+        "url": "https://www.cancer.gov/about-cancer/causes-prevention/genetics/brca-fact-sheet"
+      }
+    ]
+  },
+  {
+    "id": "male_breast_cancer",
+    "question": "Can men develop breast cancer?",
+    "aliases": [
+      "Can a man get breast cancer?",
+      "Do men have breast cancer?",
+      "Is breast cancer possible in men?"
+    ],
+    "answer": "Yes. Men can develop breast cancer because they have breast tissue, although it is much less common than in women. A new breast or nipple change in a man should also be assessed by a qualified clinician. [1]",
+    "sources": [
+      {
+        "title": "Male Breast Cancer",
+        "publisher": "National Cancer Institute",
+        "url": "https://www.cancer.gov/types/breast/male-breast-cancer"
+      }
+    ]
+  },
+  {
+    "id": "higher_than_average_risk",
+    "question": "What does a higher-than-average risk result mean?",
+    "aliases": [
+      "What does higher breast cancer risk mean?",
+      "What should I do with a higher-than-average risk result?",
+      "Does a high-risk result mean I have cancer?"
+    ],
+    "answer": "It means the tool placed the information entered into a category above its comparison group. It is not a diagnosis and does not mean cancer is present. The meaning depends on the tool, its inputs, and the population it was designed for. Ask the clinician or service that provided the result to explain its limits and appropriate next steps. [1]",
+    "sources": [
+      {
+        "title": "Breast Cancer Risk Factors",
+        "publisher": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/breast-cancer/risk-factors/index.html"
+      }
+    ]
+  },
+  {
+    "id": "average_risk",
+    "question": "Does an average-risk result mean I cannot develop breast cancer?",
+    "aliases": [
+      "Does average risk mean zero risk?",
+      "Can I still get breast cancer if I am average risk?",
+      "Does a normal risk result rule out breast cancer?"
+    ],
+    "answer": "No. An average-risk result is not a guarantee or a diagnosis, and it cannot rule out breast cancer. People without known risk factors can still develop it. A new or persistent breast change needs clinical assessment regardless of a risk result. [1]",
+    "sources": [
+      {
+        "title": "Breast Cancer Risk Factors",
+        "publisher": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/breast-cancer/risk-factors/index.html"
+      }
+    ]
+  },
+  {
+    "id": "breast_lump",
+    "question": "What should I do if I discover a breast lump?",
+    "aliases": [
+      "I found a lump in my breast, what should I do?",
+      "Should I get a breast lump checked?",
+      "I have a new breast lump"
+    ],
+    "answer": "Arrange a timely clinical assessment for a new breast lump, even if it does not hurt. A lump alone cannot tell you its cause; a clinician can decide whether examination or tests are needed. Do not rely on a chatbot to diagnose it. [1]",
+    "sources": [
+      {
+        "title": "Benign and Precancerous Breast Lumps and Conditions",
+        "publisher": "National Cancer Institute",
+        "url": "https://www.cancer.gov/types/breast/causes-risk-factors/benign-breast-lumps"
+      }
+    ]
+  },
+  {
+    "id": "abnormal_mammogram",
+    "question": "What happens after an abnormal mammogram?",
+    "aliases": [
+      "What happens if my mammogram is abnormal?",
+      "Does an abnormal mammogram mean cancer?",
+      "What is the next step after an abnormal mammogram?"
+    ],
+    "answer": "An abnormal screening mammogram is not, by itself, a cancer diagnosis. The screening service or clinician should explain the result and any follow-up. Depending on the finding, follow-up may include additional images or other tests. Contact the service that arranged the mammogram if the next step is unclear. [1]",
+    "sources": [
+      {
+        "title": "Mammograms",
+        "publisher": "National Cancer Institute",
+        "url": "https://www.cancer.gov/types/breast/screening/mammograms"
+      }
+    ]
+  },
+  {
+    "id": "chatbot_diagnosis",
+    "question": "Can a chatbot diagnose breast cancer?",
+    "aliases": [
+      "Can AI diagnose breast cancer?",
+      "Can you tell me if I have breast cancer?",
+      "Can a chatbot tell whether a lump is cancer?"
+    ],
+    "answer": "No. A chatbot cannot diagnose breast cancer or determine the cause of a breast change. It can provide general education, but diagnosis requires assessment by a qualified health professional and any tests they consider appropriate. [1]",
+    "sources": [
+      {
+        "title": "Breast cancer",
+        "publisher": "World Health Organization",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer"
+      }
+    ]
+  }
+]
